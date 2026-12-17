@@ -1,4 +1,4 @@
-<img src="assets/logo_128.png" width="96" align="right" alt="">
+<img src="assets/logo_128.png" width="80" alt="Yokogawa CQ1 viewer icon">
 
 # Yokogawa CQ1 viewer
 
