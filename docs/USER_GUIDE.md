@@ -42,7 +42,14 @@ Everything is detected automatically.
 
 ## The window
 
-![The window](images/screenshot_dapi.png)
+![The main window, numbered](images/guide_main_window.png)
+
+1 folder (path, **Recent folders**, **Browse...**, **Load**) · 2 **Fields** / **Tile scans** tabs, well picker, field list,
+**go to field** · 3 [Mark and crop](#marking-fields) · 4 Montage and export ([montage frames](#montage-frames),
+[PNG](#save-png-or-tiff), [video](#save-a-video-f), [keep](#keep-for-fast-reopening)) · 5 Open in (Copy path, Explorer, other
+source) · 6 [View](#views) · 7 Z and time ([time courses](#time-courses-and-videos)) · 8 Channels ·
+9 [Brightness and contrast](#contrast-and-colours) · 10 Image enhancement (clean, scale bar, time stamp) · 11 Histogram ·
+12 status line. Shown: DAPI only (C1, 405 nm), MIP, auto contrast.
 
 One pastel colour per job, each group with a header. Left = handling, right = how the picture looks.
 
@@ -262,6 +269,11 @@ estimated size). Exact copies (no quality loss), about 3-5 MB per field, channel
 2. To export only a region, zoom to it with the mouse wheel.
 3. Press `f` (**Save video...**) and choose:
 
+![The Save video dialog, numbered](images/guide_save_video.png)
+
+1 time points · 2 Z · 3 area · 4 video size · 5 speed · 6 time stamp · 7 scale bar · 8 contrast (follows each frame / fixed) ·
+9 clean · 10 tone · 11 format. (Dialog of a small made-up time course.)
+
 | Setting | Meaning |
 |---|---|
 | Time points | from / to / every n-th |
@@ -369,6 +381,10 @@ mosaics first: the coordinates belong to the image you click on.
 `e` (**Save PNG...**) saves the current image, or the whole stitched scan in the tile-scan view, at full resolution. In the
 [Ortho view](#ortho-view) it saves the three panels with their cut lines (the button then reads **Save ortho PNG...**); there
 is no settings dialog, only the file name. The table below is for the other views.
+
+![The Save PNG dialog, numbered](images/guide_save_png.png)
+
+1 Z · 2 size (with the memory needed) · 3 scale bar · 4 one grey image per channel · 5 format.
 
 | Setting | Choice |
 |---|---|
