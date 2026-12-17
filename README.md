@@ -7,11 +7,21 @@ folder, stitch tile scans on the fly, and export figures and videos. No stack as
 
 ## Install
 
-**Windows, no Python needed:** download `yokogawa-cq1-viewer-windows-....zip` from
-[Releases](https://github.com/mschrmschr/yokogawa-cq1-viewer/releases/latest), unzip, double-click
-`yokogawa-cq1-viewer.exe`.
+### Windows program (no Python needed)
 
-**With Python:** download the ZIP (green **Code** button) or `git clone https://github.com/mschrmschr/yokogawa-cq1-viewer.git`,
+1. Open the [latest release](https://github.com/mschrmschr/yokogawa-cq1-viewer/releases/latest) and, under **Assets**,
+   download `yokogawa-cq1-viewer-windows-<version>.zip` (about 75 MB; not "Source code").
+2. Right-click the zip → **Extract All...**, e.g. into `%USERPROFILE%\Programs\`. Do not start it from inside the zip.
+3. In the extracted folder `yokogawa-cq1-viewer`, double-click **`yokogawa-cq1-viewer.exe`** (first start 10-20 s).
+4. If Windows shows "Windows protected your PC": **More info** → **Run anyway** (the program is not signed with a paid
+   certificate).
+
+Shortcut: right-click the `.exe` → **Send to** → **Desktop (create shortcut)**. Update: delete the folder, extract the
+new zip. Nothing is installed; keep all files in the folder together.
+
+### With Python (any system)
+
+Download the ZIP (green **Code** button) or `git clone https://github.com/mschrmschr/yokogawa-cq1-viewer.git`,
 then in the Anaconda Prompt, in that folder:
 
 ```
