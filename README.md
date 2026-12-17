@@ -7,8 +7,12 @@ folder, stitch tile scans on the fly, and export figures and videos. No stack as
 
 ## Install
 
-Download the ZIP (green **Code** button) or `git clone https://github.com/mschrmschr/yokogawa-cq1-viewer.git`, then in the
-Anaconda Prompt, in that folder:
+**Windows, no Python needed:** download `yokogawa-cq1-viewer-windows-....zip` from
+[Releases](https://github.com/mschrmschr/yokogawa-cq1-viewer/releases/latest), unzip, double-click
+`yokogawa-cq1-viewer.exe`.
+
+**With Python:** download the ZIP (green **Code** button) or `git clone https://github.com/mschrmschr/yokogawa-cq1-viewer.git`,
+then in the Anaconda Prompt, in that folder:
 
 ```
 conda env create -f environment.yml
@@ -18,7 +22,8 @@ Step by step, updating and removing: [install guide](docs/INSTALL.md).
 
 ## Start
 
-- **Windows:** double-click `start_viewer.bat`, or drag a run folder onto it.
+- **Windows program:** double-click `yokogawa-cq1-viewer.exe`, or drag a run folder onto it.
+- **Windows with Python:** double-click `start_viewer.bat`, or drag a run folder onto it.
 - **Any system:** `python stack_browser.py ["<run folder>"]`
 
 Then open the run folder (the one that contains `Image\`).
